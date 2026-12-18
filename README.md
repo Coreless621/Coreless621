@@ -1,35 +1,33 @@
-## Hi there 👋
+## About me
 
-I'm a Reinforcment Learning and Robotics enthusiast. 
+Computer Science student at TU Berlin with a strong interest in Reinforcement Learning and Robotics.
 
-🎯Goals:
+My focus is on understanding the mathematical and algorithmic foundations of artificial intelligence and applying them to robotic systems.
 
-  - Collecting experience in RL training
-  - Exploring new network architectures and training techniques
-  - Deploying AI networks in the real world
-  - Dive deeper into Deep RL, Sim2Real, Simulators(IsaacSim) and more
+### Current Focus
 
-🔎Interests:
-  - Reinforcement Learning
-  - (Humanoid)Robotics and control
-  - Vision based agents
+- Mathematical and theoretical foundations of Deep Learning
+- Understanding and implementing neural network architectures and learning algorithms from scratch
+- Deep Reinforcement Learning and policy optimization
+- Applying machine learning to robotics and control
 
-- 🔭 I’m currently working on gymnasium environments
-- 🌱 I’m currently learning about implementing CNNs, LSTMs and GRUs
-- 🤔 I’m looking to chat about RL in robotics 
-- 📫 How to reach me: chrisdeutsch@magenta.de
+### Interests
 
-<!--
-**Coreless621/Coreless621** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Reinforcement Learning
+- Humanoid Robotics and Control
+- Robot Learning and Embodied AI
+- Vision-based Agents
+- Neural Network Architectures
+- Simulation and Sim-to-Real Transfer
 
-Here are some ideas to get you started:
+### Goals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Develop a deep theoretical and practical understanding of AI
+- Build and train autonomous robotic agents
+- Explore advanced learning algorithms and training techniques
+- Bridge the gap between simulation and real-world robotic systems
+- Pursue a career in Reinforcement Learning and Robot Learning
+
+### Contact
+
+chrisdeutsch@magenta.de
